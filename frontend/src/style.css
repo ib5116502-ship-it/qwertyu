@@ -1,0 +1,41 @@
+body{
+    font-family: Arial, sans-serif;
+    margin:40px;
+    background-color: aliceblue;
+}
+
+h1 {
+    color: #333;
+}
+
+.status{
+    margin-bottom: 20px;
+    color: green;
+    font-weight: 700;
+}
+
+.status--error{
+    color: rgb(182,11,11);
+}
+.error{
+    color: #f03131;
+    background: #fff ;
+    padding: 8px 12px;
+    width:374px;
+}
+
+table{
+    border-collapse: separate;
+    width: 400px;
+    background-color: white;
+}
+
+th,td{
+    border:1px solid #bababa;
+    padding: 12px;
+    text-align: left;
+}
+
+th{
+    background: #eee;
+}
